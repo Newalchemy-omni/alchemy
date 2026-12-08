@@ -5,6 +5,18 @@
 - Compiler: solc `v0.8.24`, viaIR, optimizer 200 runs, evmVersion `cancun`
 - Dependencies: OpenZeppelin Contracts v5 (Ownable / ReentrancyGuard / IERC20 / SafeERC20)
 
+## Modules
+
+This repository also hosts the following modules (each in its own directory with its own README and license):
+
+| Module | Language | Description |
+|---|---|---|
+| [`ERC8004-pay/`](./ERC8004-pay) | Solidity (Foundry) | **ERC-8004 — AI Agent Payment Standard**: a draft EIP and reference implementation for agent-to-agent payments on EVM chains |
+| [`omnicore/`](./omnicore) | C++17 | **Omni Core (Omni Layer)**: a fast, portable implementation of the Omni protocol — a Bitcoin-anchored layer-2 token & smart-contract platform (consensus engine, RPC, DEX, crowdsale and metadata logic packaged as a standalone library) |
+| [`uniswap-dualpool/`](./uniswap-dualpool) | Solidity (Foundry) | **DualPool**: a Uniswap-style AMM over two ERC-4626 yield-bearing vaults (GPL-2.0) |
+
+The `gh-pages` branch additionally hosts the project's web frontends on GitHub Pages (`/alchemy/1213/` and `/alchemy/613/`).
+
 ---
 
 ## BTCA → BTCB (one-way)
