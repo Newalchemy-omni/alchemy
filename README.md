@@ -62,7 +62,7 @@ A dedicated free claim contract. Claim directly from a browser: open the contrac
 
 **Write Contract (claim)**
 
-- `claim()` — claim today's unlocked BTCA / BTCC; no payable amount and no fee
+- `claim()` — claim today's unlocked BTCA / BTCC
 
 **Read Contract (queries)**
 
