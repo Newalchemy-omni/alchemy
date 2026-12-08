@@ -62,7 +62,7 @@ A dedicated free claim contract. Claim directly from a browser: open the contrac
 
 **Write Contract (claim)**
 
-- `claim()` — claim today's unlocked BTCA / BTCC; no payable amount and no fee; payout is 85% to the claimer, 10% to the upline node, 5% to the peer node, plus 20-generation acceleration rewards
+- `claim()` — claim today's unlocked BTCA / BTCC; no payable amount and no fee
 
 **Read Contract (queries)**
 
