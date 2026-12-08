@@ -52,6 +52,24 @@ Flow — BTCA is truly burned, BTCB is paid out from the BTCBVault:
 - **Pause switch**: `setBtcaToBtcbPaused(true)` halts the BTCA→BTCB direction in an emergency
 - **Reentrancy**: all swap entry points are `nonReentrant`
 
+---
+
+## BnbPowerClaim (claim contract)
+
+- Contract: [`0x9Bc8269818e514Cd7Eaf7a2715440A3FF5a39BAa`](https://bscscan.com/address/0x9Bc8269818e514Cd7Eaf7a2715440A3FF5a39BAa#code) (verified on BscScan, MIT)
+
+A dedicated free claim contract. Claim directly from a browser: open the contract on BscScan, connect a wallet, and call `claim()` — nothing to type, nothing to pay. It releases tokens already unlocked by the DualPool mining pool and shares the same per-user ledger and 24h cooldown as the site frontend claim.
+
+**Write Contract (claim)**
+
+- `claim()` — claim today's unlocked BTCA / BTCC; no payable amount and no fee; payout is 85% to the claimer, 10% to the upline node, 5% to the peer node, plus 20-generation acceleration rewards
+
+**Read Contract (queries)**
+
+- `claimable(user)` — whether the user can claim right now (`true` / `false`)
+- `pending(user)` — the BTCA / BTCC amounts claimable right now (returns 0, 0 while on cooldown)
+- `nextClaimAt(user)` — timestamp of the next allowed claim (= last claim + 24h)
+
 ## References
 
 Open-source projects referenced by this repository:
